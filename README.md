@@ -1,3 +1,12 @@
+<!-- dynamic-badges -->
+<p align="center">
+  <a href="https://github.com/MaximilianoRodrigoSoria/demo-ia-product/actions"><img src="https://img.shields.io/github/actions/workflow/status/MaximilianoRodrigoSoria/demo-ia-product/ci.yml?style=flat-square&logo=githubactions&logoColor=white&label=CI&labelColor=1A1C1F&color=06C69C" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/MaximilianoRodrigoSoria/demo-ia-product?style=flat-square&labelColor=1A1C1F&color=06C69C" alt="License"></a>
+  <img src="https://img.shields.io/github/last-commit/MaximilianoRodrigoSoria/demo-ia-product?style=flat-square&labelColor=1A1C1F&color=06C69C" alt="Last commit">
+  <a href="https://maximilianorodrigosoria.github.io/demo-ia-product/"><img src="https://img.shields.io/badge/GitHub_Pages-online-02ECB6?style=flat-square&logo=githubpages&logoColor=white&labelColor=1A1C1F" alt="Pages"></a>
+  <img src="https://img.shields.io/badge/Java-21-06C69C?style=flat-square&logo=openjdk&logoColor=white&labelColor=1A1C1F" alt="lang">
+</p>
+
 # Demo IA Product API
 
 API REST para la gestión de productos con inteligencia artificial.
